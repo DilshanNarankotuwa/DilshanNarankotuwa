@@ -1,139 +1,51 @@
 {
-  "header": {
-    "prompt": "whoami",
-    "name": "Dilshan Narankotuwa",
-    "taglines": [
-      "Data Scientist · Machine Learning · Statistics",
-      "Production-ready Python, from notebook to deployment",
-      "Chemistry (Honors) × Computational Chemistry"
-    ],
-    "hashtags": "#machine-learning #statistics #python #computational-chemistry",
-    "formula": "C₈H₁₀N₄O₂ · fuel"
-  },
-
-  "links": [
-    {"file": "link-portfolio.svg", "label": "Portfolio", "note": "see my work",   "icon": "arrow", "color": "cyan"},
-    {"file": "link-linkedin.svg",  "label": "LinkedIn",  "note": "let's connect", "icon": "in",    "color": "blue"},
-    {"file": "link-email.svg",     "label": "Email",     "note": "say hello",     "icon": "at",    "color": "amber"}
+  "username": "DilshanNarankotuwa",
+  "name": "Dilshan Narankotuwa",
+  "title": "Data Scientist",
+  "statement": "Machine learning, statistics and production-ready Python.",
+  "facts": [
+    ["CURRENT ROLE", "Data Science Intern, SpectrifyAI"],
+    ["EDUCATION", "Chemistry, University of Sri Jayewardenepura"]
   ],
-
-  "sections": {
-    "lab_report":  {"file": "01-lab-report.svg",         "number": "01", "title": "LAB REPORT",                "tag": "// about"},
-    "compounds":   {"file": "02-featured-compounds.svg", "number": "02", "title": "FEATURED COMPOUNDS",        "tag": "// projects"},
-    "skills":      {"file": "03-periodic-table.svg",     "number": "03", "title": "PERIODIC TABLE OF SKILLS",  "tag": "// skills"},
-    "scheme":      {"file": "04-reaction-scheme.svg",    "number": "04", "title": "REACTION SCHEME",           "tag": "// workflow"},
-    "sds":         {"file": "05-safety-data-sheet.svg",  "number": "05", "title": "SAFETY DATA SHEET",         "tag": "// fun"}
-  },
-
-  "lab_report": {
-    "window_title": "dilshan@lab: ~/profile",
-    "command": "python whoami.py",
-    "fields": [
-      ["name", "Dilshan Narankotuwa"],
-      ["role", "Data Scientist"],
-      ["stack", ["Python", "scikit-learn", "SQL", "RDKit"]],
-      ["background", "Chemistry (Honors) -> Computational Chemistry"],
-      ["now", "Data Science Intern @ SpectrifyAI"],
-      ["building", "models, pipelines & docking tools"]
-    ]
-  },
-
-  "compounds": [
-    {
-      "file": "compound-1-laptop-price-predictor.svg",
-      "title": "Laptop Price Predictor",
-      "summary": "4 regressors compared · tuned random forest",
-      "tags": ["Python", "scikit-learn", "Random Forest", "Flask"],
-      "metric": "1,303",
-      "metric_lines": ["laptops modelled", "served with Flask"],
-      "color": "cyan",
-      "visual": "regression",
-      "caption": "price = f(specs)"
-    },
-    {
-      "file": "compound-2-galaxy-bridge-tool.svg",
-      "title": "Galaxy Bridge Tool",
-      "summary": "Parallel docking of molecule libraries",
-      "tags": ["RDKit", "AutoDock Vina", "Parallel", "Pose ranking"],
-      "metric": "Parallel",
-      "metric_lines": ["libraries docked", "poses ranked"],
-      "color": "violet",
-      "visual": "docking",
-      "caption": "dock | rank poses"
-    },
-    {
-      "file": "compound-3-gigahz.svg",
-      "title": "GigaHz",
-      "summary": "PC builder that checks parts against rules",
-      "tags": ["React", "Express", "PostgreSQL", "JavaScript"],
-      "metric": "80+",
-      "metric_lines": ["GitHub stars", "full-stack PC builder"],
-      "color": "teal",
-      "visual": "chip",
-      "caption": "✓ parts compatible"
-    },
-    {
-      "file": "compound-4-galaxy-pi-project.svg",
-      "title": "Galaxy-Pi-Project",
-      "summary": "Raspberry Pi 5 tablet for thesis docking",
-      "tags": ["Raspberry Pi 5", "Docking", "Briefcase rig"],
-      "metric": "Pi 5",
-      "metric_lines": ["thesis docking rig", "tablet ⇄ briefcase"],
-      "color": "rose",
-      "visual": "dock",
-      "caption": "tablet ⇄ docking rig"
-    }
+  "buttons": [
+    {"file": "btn-email.svg", "label": "Email", "icon": "mail"},
+    {"file": "btn-linkedin.svg", "label": "LinkedIn", "icon": "linkedin"},
+    {"file": "btn-portfolio.svg", "label": "Portfolio", "icon": "web"}
   ],
-
-  "skills": {
-    "groups": {
-      "tools": ["Languages & tools", "cyan"],
-      "ml":    ["Machine learning", "violet"],
-      "chem":  ["Chemistry", "amber"],
-      "web":   ["Web & data", "teal"],
-      "hw":    ["Hardware", "rose"]
-    },
-    "elements": [
-      ["Py", "Python", "tools"], ["Sq", "SQL", "tools"], ["Js", "JavaScript", "tools"], ["Gt", "Git", "tools"],
-      ["Fl", "Flask", "web"], ["Re", "React", "web"], ["Ex", "Express", "web"],
-      ["Ml", "Mach. Learn.", "ml"], ["St", "Statistics", "ml"], ["Rg", "Regression", "ml"], ["Rf", "Random Forest", "ml"],
-      ["Sk", "scikit-learn", "ml"], ["Pd", "Pandas", "ml"], ["Np", "NumPy", "ml"],
-      ["Cc", "Comp. Chem.", "chem"], ["Rd", "RDKit", "chem"], ["Vi", "AutoDock Vina", "chem"], ["Dk", "Mol. Docking", "chem"],
-      ["Pg", "PostgreSQL", "web"], ["Pi", "Raspberry Pi", "hw"], ["Nx", "Next...", "next"]
-    ]
-  },
-
-  "scheme": {
-    "caption": "SCHEME 1 · HOW I TURN DATA INTO DECISIONS",
-    "steps": [
-      {"label": "Raw Data",          "icon": "database", "color": "cyan"},
-      {"label": "Domain|Knowledge",  "icon": "flask",    "color": "amber"},
-      {"label": "Features",          "icon": "grid",     "color": "violet"},
-      {"label": "Model",             "icon": "tree",     "color": "teal"},
-      {"label": "Insight",           "icon": "bars",     "color": "lime"}
+  "experience": {
+    "company": "SpectrifyAI",
+    "role": "Data Science Intern",
+    "period": "Jun 2026 to present",
+    "points": [
+      "Machine learning models that predict tea chemistry from sensor data",
+      "Calibration transfer so one model works across many devices",
+      "RAG knowledge assistant fed by an automated daily data pipeline"
     ],
-    "arrows": [["clean", "explore"], ["fit + CV", "tune"], ["Flask", "deploy"]],
-    "yield": "yield: reproducible ✓"
+    "tags": ["Python", "Ensemble models", "Calibration transfer", "RAG", "Supabase pgvector", "GitHub Actions"]
   },
-
-  "sds": {
-    "id": "SDS-0001 · REV. 2026",
-    "signal": "SIGNAL WORD: WARNING",
-    "diamond": {"top": "3", "left": "0", "right": "2", "bottom": "Py"},
-    "caption": "NFPA 704 (loosely interpreted)",
-    "rows": [
-      ["PRODUCT",   "Dilshan Narankotuwa, Data Scientist (chemistry-grade)"],
-      ["HAZARDS",   "May cause sudden dashboards and unrequested charts"],
-      ["HANDLING",  "Feed clean data. Keep away from p-hacking and leaks."],
-      ["FIRST AID", "Overfitting? Apply cross-validation + regularization."],
-      ["FIRE",      "Never tune on the test set. Split before you peek."],
-      ["STORAGE",   "Everything in git. Notebooks must be reproducible."]
-    ]
-  },
-
-  "footer": {
-    "file": "footer.svg",
-    "title": ["Let’s lower the", "activation energy."],
-    "text": ["Open to collaborations, data science roles", "and research projects. Say hi!"]
-  }
+  "projects": [
+    {"file": "card-laptop.svg", "category": "MACHINE LEARNING", "title": "Laptop Price Predictor",
+     "lines": ["Compared four regressors on 1,303 laptops,", "tuned a random forest, served it with Flask."],
+     "metric": "0.78", "metric_label": "R\u00b2 on held-out data",
+     "tags": ["scikit-learn", "Random forest", "GridSearchCV", "Flask"]},
+    {"file": "card-galaxy.svg", "category": "SCIENTIFIC COMPUTING", "title": "Galaxy Bridge Tool",
+     "lines": ["Docks a whole molecule library in parallel", "and ranks the best poses. Thesis tool."],
+     "metric": "All cores", "metric_label": "parallel docking",
+     "tags": ["Python", "RDKit", "AutoDock Vina", "multiprocessing"]},
+    {"file": "card-gigahz.svg", "category": "FULL STACK", "title": "GigaHz",
+     "lines": ["PC builder that checks every part against", "hardware rules before you can buy it."],
+     "metric": "80+", "metric_label": "GitHub stars",
+     "tags": ["React", "Express", "PostgreSQL", "Vercel"]},
+    {"file": "card-pi.svg", "category": "HARDWARE", "title": "Pi Machine",
+     "lines": ["Raspberry Pi 5 tablet that docks into a", "briefcase laptop, built to run my thesis."],
+     "metric": "~15/h", "metric_label": "ligands docked",
+     "tags": ["Raspberry Pi 5", "AutoDock Vina", "Power design"]}
+  ],
+  "skills": [
+    ["Machine learning", ["scikit-learn", "XGBoost", "TensorFlow", "Ensemble models", "RAG and LLM apps"]],
+    ["Data and statistics", ["Python", "pandas", "NumPy", "SciPy", "SQL", "R"]],
+    ["Visualization", ["Matplotlib", "Seaborn", "Jupyter"]],
+    ["Engineering", ["Flask", "React", "Express", "PostgreSQL", "Supabase", "GitHub Actions"]],
+    ["Scientific computing", ["RDKit", "AutoDock Vina", "Calibration transfer"]]
+  ]
 }
