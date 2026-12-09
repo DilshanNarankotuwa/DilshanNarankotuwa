@@ -1,139 +1,57 @@
-<div align="center">
+<!--
+  Profile README for github.com/DilshanNarankotuwa
+  Every picture below is an animated SVG in the assets folder.
+  To change any wording, edit lab/profile.json and run:
+      pip install fonttools brotli
+      python lab/build.py
+-->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=900&center=true&vCenter=true&width=950&lines=Dilshan+:+Data+Scientist;Science+%E2%86%92+Data+%E2%86%92+Real+World+Impact;Python+%7C+Machine+Learning+%7C+SQL+%7C+Analytics;Turning+Data+Into+Decisions." />
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Dilshan Narankotuwa. Data Scientist working in machine learning and statistics. Production-ready Python, from notebook to deployment. Chemistry (Honors) and computational chemistry.">
+</p>
 
-<br/><br/>
+<p align="center">
+  <a href="https://personal-portfolio-zeta-coral.vercel.app"><img src="assets/link-portfolio.svg" height="62" alt="Portfolio: see my work"></a>
+  <a href="https://www.linkedin.com/in/dilshan-narankotuwa"><img src="assets/link-linkedin.svg" height="62" alt="LinkedIn: let's connect"></a>
+  <a href="mailto:narankotuwadilshan@gmail.com"><img src="assets/link-email.svg" height="62" alt="Email: say hello"></a>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=DilshanNarankotuwa&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/DilshanNarankotuwa?label=Followers&style=for-the-badge&color=blue" />
-<img src="https://img.shields.io/github/stars/DilshanNarankotuwa?affiliations=OWNER&style=for-the-badge&label=Stars&color=blue" />
+<p>
+  <img src="assets/01-lab-report.svg" width="100%" alt="01 Lab report. Name: Dilshan Narankotuwa. Role: Data Scientist. Stack: Python, scikit-learn, SQL, RDKit. Background: Chemistry (Honors), moving into computational chemistry. Now: Data Science Intern at SpectrifyAI. Building: models, pipelines and docking tools.">
+</p>
 
-<br/><br/>
+<p>
+  <img src="assets/02-featured-compounds.svg" width="100%" alt="02 Featured compounds: my projects">
+</p>
 
-<img src="https://img.shields.io/badge/Role-Data%20Scientist-informational" />
-<img src="https://img.shields.io/badge/Focus-ML%20%26%20Analytics-blue" />
-<img src="https://img.shields.io/badge/Background-Science%20Driven-2ea44f" />
-<img src="https://img.shields.io/badge/Mindset-Problem%20Solver-8A2BE2" />
+<p>
+  <a href="https://github.com/DilshanNarankotuwa/Laptop_Price_Predictor"><img src="assets/compound-1-laptop-price-predictor.svg" width="100%" alt="Compound 01, Laptop Price Predictor. Four regressors compared and a tuned random forest. 1,303 laptops modelled and served with Flask. Python, scikit-learn, Random Forest, Flask."></a>
+</p>
 
-</div>
+<p>
+  <a href="https://github.com/DilshanNarankotuwa/Galaxy-Bridge-Tool"><img src="assets/compound-2-galaxy-bridge-tool.svg" width="100%" alt="Compound 02, Galaxy Bridge Tool. Parallel docking of molecule libraries, with poses ranked. RDKit, AutoDock Vina, parallel processing, pose ranking."></a>
+</p>
 
----
+<p>
+  <a href="https://github.com/DilshanNarankotuwa/GigaHz"><img src="assets/compound-3-gigahz.svg" width="100%" alt="Compound 03, GigaHz. A full-stack PC builder that checks parts against compatibility rules. 80+ GitHub stars. React, Express, PostgreSQL, JavaScript."></a>
+</p>
 
-## 👋 Who I Am
+<p>
+  <a href="https://github.com/DilshanNarankotuwa/Galaxy-Pi-Project"><img src="assets/compound-4-galaxy-pi-project.svg" width="100%" alt="Compound 04, Galaxy-Pi-Project. A Raspberry Pi 5 tablet that docks into a briefcase rig, built to run thesis docking."></a>
+</p>
 
-I’m a **science-trained data professional** focused on solving real-world problems using **data science, machine learning, and analytical thinking**.
+<p>
+  <img src="assets/03-periodic-table.svg" width="100%" alt="03 Periodic table of skills. Languages and tools: Python, SQL, JavaScript, Git. Machine learning: machine learning, statistics, regression, random forest, scikit-learn, pandas, NumPy. Chemistry: computational chemistry, RDKit, AutoDock Vina, molecular docking. Web and data: Flask, React, Express, PostgreSQL. Hardware: Raspberry Pi.">
+</p>
 
-My background in **Chemistry, research workflows, and computational systems** trained me to think in terms of:
+<p>
+  <img src="assets/04-reaction-scheme.svg" width="100%" alt="04 Reaction scheme, how I turn data into decisions. Raw data plus domain knowledge, cleaned and explored into features, fitted and tuned with cross-validation into a model, deployed with Flask as insight. Yield: reproducible.">
+</p>
 
-✔ precision  
-✔ evidence-based reasoning  
-✔ structured experimentation  
-✔ reproducibility  
-✔ logical decision-making  
+<p>
+  <img src="assets/05-safety-data-sheet.svg" width="100%" alt="05 Safety data sheet. Product: Dilshan Narankotuwa, Data Scientist (chemistry-grade). Hazards: may cause sudden dashboards and unrequested charts. Handling: feed clean data, keep away from p-hacking and leaks. First aid: for overfitting, apply cross-validation and regularization. Fire: never tune on the test set, split before you peek. Storage: everything in git, notebooks must be reproducible.">
+</p>
 
-Today, I apply that same mindset to building **predictive models, data pipelines, and business-driven insights**.
-
-> I don’t use data to create dashboards only.  
-> I use data to **solve problems and drive decisions**.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DilshanNarankotuwa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DilshanNarankotuwa&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=DilshanNarankotuwa&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🧠 What Makes Me Valuable
-
-Science taught me:
-
-✔ patience with complexity  
-✔ data-driven thinking  
-✔ hypothesis testing mindset  
-✔ accuracy under uncertainty  
-✔ disciplined problem solving  
-
-That’s why my work tends to be:
-
-✔ analytical  
-✔ structured  
-✔ interpretable  
-✔ business-oriented  
-✔ scalable  
-
-I’m comfortable working where **data, logic, and impact intersect**.
-
----
-
-## 💻 Data Science Stack
-
-### Programming
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=plastic)
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=plastic&logo=r&logoColor=white)
-
-### Machine Learning
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=plastic&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=plastic&logo=tensorflow&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=plastic)
-![Statistics](https://img.shields.io/badge/Statistics-00599C?style=plastic)
-
-### Data Analysis
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black)
-![Seaborn](https://img.shields.io/badge/Seaborn-0099cc?style=plastic)
-
-### Database & Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=plastic&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405e?style=plastic&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=plastic&logo=Jupyter&logoColor=white)
-
----
-
-## 🚀 Current Focus
-
-✔ Machine Learning Projects  
-✔ Predictive Modeling  
-✔ Data Cleaning & Feature Engineering  
-✔ Statistical Analysis  
-✔ Model Deployment  
-✔ AI & Advanced Analytics Growth Path  
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DilshanNarankotuwa&theme=tokyo-night&hide_border=true&area=true" />
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-📧 Email: **narankotuwadilshan@gmail.com**  
-🔗 LinkedIn: **www.linkedin.com/in/dilshan-narankotuwa**
-
----
-
-<div align="center">
-
-### ⚡ Transforming Data Into Decisions
-
-</div>
+<p>
+  <a href="mailto:narankotuwadilshan@gmail.com"><img src="assets/footer.svg" width="100%" alt="Let's lower the activation energy. Open to collaborations, data science roles and research projects. Say hi!"></a>
+</p>
