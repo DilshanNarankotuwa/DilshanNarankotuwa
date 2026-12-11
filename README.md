@@ -1,27 +1,52 @@
-<p align="center"><img src="assets/header.svg" width="100%" alt="Dilshan Narankotuwa, Data Scientist" /></p>
+<h1 align="center">Hi, I'm Dilshan Narankotuwa 👋</h1>
 
 <p align="center">
-  <a href="https://github.com/DilshanNarankotuwa?tab=followers"><img src="https://img.shields.io/github/followers/DilshanNarankotuwa?label=Followers&style=for-the-badge&labelColor=0d1624&color=1f6f8b" alt="Followers" /></a>
-  <a href="https://github.com/DilshanNarankotuwa?tab=repositories"><img src="https://img.shields.io/github/stars/DilshanNarankotuwa?affiliations=OWNER&label=Total%20stars&style=for-the-badge&labelColor=0d1624&color=1f6f8b" alt="Total stars" /></a>
-  <img src="https://komarev.com/ghpvc/?username=DilshanNarankotuwa&label=PROFILE+VIEWS&style=for-the-badge&color=1f6f8b" alt="Profile views" />
+  <b>Data Science Intern at <a href="https://spectrify.ai">SpectrifyAI</a></b><br/>
+  I build machine learning models, data pipelines and small tools that make data useful.
 </p>
 
 <p align="center">
-  <a href="https://personal-portfolio-zeta-coral.vercel.app">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/dilshan-narankotuwa">LinkedIn</a> ·
-  <a href="mailto:narankotuwadilshan@gmail.com">Email</a>
+  <a href="https://github.com/DilshanNarankotuwa"><img src="https://img.shields.io/github/followers/DilshanNarankotuwa?label=Followers&style=for-the-badge&logo=github&color=24292e" alt="GitHub followers"/></a>
+  <a href="https://spectrify.ai"><img src="https://img.shields.io/badge/Work-SpectrifyAI-0A66C2?style=for-the-badge" alt="SpectrifyAI"/></a>
+  <img src="https://komarev.com/ghpvc/?username=DilshanNarankotuwa&style=for-the-badge&color=brightgreen&label=Profile+views" alt="Profile views"/>
 </p>
 
-## Projects
+---
 
-<p align="center"><img src="assets/card-rag.svg" width="100%" alt="RAG Knowledge Assistant, main project" /></p>
-<p align="center"><img src="assets/card-nir.svg" width="100%" alt="NIR machine learning model" /></p>
-<p align="center"><img src="assets/card-tea.svg" width="100%" alt="Tea disease detector" /></p>
-<p align="center"><a href="https://github.com/DilshanNarankotuwa/GigaHz"><img src="assets/card-gigahz.svg" width="100%" alt="GigaHz PC builder" /></a></p>
+### 🧑‍💻 About me
 
-## Skills
+- 🔬 I work on **NIR spectroscopy models** that predict tea chemistry from spectra
+- 🤖 I build **RAG and LLM tools**, like an internal knowledge assistant for research papers
+- 📊 I enjoy **machine learning, statistics and data visualization**
+- 🛠️ In my free time I build apps for myself, like a personal daily tracker
+- 🌱 Right now I'm learning more about **deep learning and MLOps**
 
-**Machine learning:** Python, scikit-learn, XGBoost, TensorFlow, RAG and LLM apps<br>
-**Data:** pandas, NumPy, SciPy, SQL, R<br>
-**Engineering:** Flask, React, Express, PostgreSQL, GitHub Actions<br>
-**Scientific computing:** RDKit, AutoDock Vina
+### 🧰 Tools I use
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,sklearn,pytorch,tensorflow,r,postgres,docker,git,linux,vscode&perline=10" alt="Data science tools"/>
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=angular,nestjs,ts,flutter,tauri,rust,supabase&perline=10" alt="App and web tools"/>
+</p>
+
+### 🚀 Things I've worked on
+
+| Project | What it does |
+|---|---|
+| **NIR Tea Models** | ML models that predict tea quality values (TPP, Thearubigins) from NIR spectra |
+| **Internal Knowledge Assistant** | RAG system that answers questions from research literature |
+| **Heads-Up** | Predicts the risk of late deliveries, with SHAP to explain the model |
+| **Daybook** | A personal desktop hub (Tauri) for daily tracking, workouts and money |
+
+### 📈 My GitHub stats
+
+<p align="center">
+  <img src="/github-metrics.svg" alt="Dilshan's GitHub metrics"/>
+</p>
+
+---
+
+<p align="center">
+  <i>Thanks for visiting! Feel free to look around my repos.</i>
+</p>
